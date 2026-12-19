@@ -53,8 +53,11 @@ namespace Lab1_DrawFigure_Canvas_Line
             set
             {
                 side_b1 = value;
-                if (SelectedTypeData != "Свой" & value > 0) 
+                if (SelectedTypeData != "Свой" & value > 0)
+                {
                     SelectedTypeData = TypeData.Last();
+                    Signal(nameof(SelectedTypeData));
+                }
             }
         }
         public int Slider_x 
